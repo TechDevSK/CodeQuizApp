@@ -23,5 +23,5 @@ Uploaded below are screenshots of the code quiz app. I will be uploading the as 
 4. Firebase is used for this project. I used Firebase authentication on the activity_sign_up.xml and activity_sign_in.xml, so when user accounts are being created all of their info will be stored on Firebase.
 
 <p align="center">
-  <img width="300" alt="Firebase Authentication Screen" src="https://github.com/user-attachments/assets/c53b06e9-a548-40a8-8adc-6ca8f8ca97b5" />
+  <img width="750" alt="Firebase Authentication Screen" src="https://github.com/user-attachments/assets/c53b06e9-a548-40a8-8adc-6ca8f8ca97b5" />
 </p>
