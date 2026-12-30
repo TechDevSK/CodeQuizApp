@@ -1,7 +1,10 @@
 CODE QUIZ APP
+Is a A Java-based Code Quiz App designed to help users test, improve, and expand their programming knowledge across multiple programming languages and web technologies, including Java, SQL, JavaScript, Python, C#, C++, PHP, and HTML5. The application provides interactive quizzes to assess users' understanding of programming concepts, with the aim of making learning more engaging, accessible, and enjoyable. It is a practical learning platform for beginners and aspiring developers to strengthen their coding skills and knowledge.
 
-Uploaded below are screenshots of the code quiz app. I will be uploading the as i go during the making of the app.
+<br>
+Uploaded below are screenshots of the code quiz app. I will be uploading them as i go during the making of the app.
 
+<br>
 1. This is the splash screen for the app, it's the first thing users will see when they open the app:
 
 <p align="center">
