@@ -4,4 +4,8 @@ Uploaded below are screenshots of the code quiz app. I will be uploading the as 
 
 1. This is the splash screen for the app, it's the first thing users will see when they open the app:
 
-<img width="717" height="717" alt="Splashy" src="https://github.com/user-attachments/assets/28cbeb4f-6b54-4e1d-8790-51f18daf9b66" />
+
+<p align="center">
+  <img width="300" alt="Quiz App Splash Screen" src="https://github.com/user-attachments/assets/28cbeb4f-6b54-4e1d-8790-51f18daf9b66" />
+</p>
+
